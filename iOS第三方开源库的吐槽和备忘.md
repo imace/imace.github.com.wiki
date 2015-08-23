@@ -1,4 +1,6 @@
-http://www.cocoachina.com/ios/20140123/7746.html转自ibireme的博客
+http://www.cocoachina.com/ios/20140123/7746.html
+
+转自ibireme的博客
  
 做iOS开发总会接触到一些第三方库，这里整理一下，做一些吐槽。
  
